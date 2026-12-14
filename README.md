@@ -54,3 +54,7 @@ Targets versions: `v1.21.9`-`v1.21.11`
 - Removed CoreProtect highlighter.
 - Gave the mod menu a new look.
 - Reworked the backend code.
+
+## Contributing
+
+If there is a bug present or you have a suggestion/idea, you may always create an [issue](https://github.com/pernio/watdad/issues) or open a [pull request](https://github.com/pernio/watdad/pulls).
