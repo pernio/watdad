@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a19523db-ee55-449d-8f89-6a7db21d4b5c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/legacy/build.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/legacy/settings.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/legacy/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LICENSE.txt" beforeDir="false" afterPath="$PROJECT_DIR$/legacy/LICENSE.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/legacy/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle.properties" beforeDir="false" afterPath="$PROJECT_DIR$/legacy/gradle.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" afterPath="$PROJECT_DIR$/legacy/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/settings.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/client/java/app/netlify/jinzo/watdad/client/OreOutlineRenderer.java" beforeDir="false" afterPath="$PROJECT_DIR$/legacy/src/client/java/app/netlify/jinzo/watdad/client/OreOutlineRenderer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/client/java/app/netlify/jinzo/watdad/client/WatdadClient.java" beforeDir="false" afterPath="$PROJECT_DIR$/legacy/src/client/java/app/netlify/jinzo/watdad/client/WatdadClient.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/client/java/app/netlify/jinzo/watdad/client/WatdadDataGenerator.java" beforeDir="false" afterPath="$PROJECT_DIR$/legacy/src/client/java/app/netlify/jinzo/watdad/client/WatdadDataGenerator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/client/java/app/netlify/jinzo/watdad/client/commands/XrayCommand.java" beforeDir="false" afterPath="$PROJECT_DIR$/legacy/src/client/java/app/netlify/jinzo/watdad/client/commands/XrayCommand.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/client/java/app/netlify/jinzo/watdad/client/compat/WatdadModMenu.java" beforeDir="false" afterPath="$PROJECT_DIR$/legacy/src/client/java/app/netlify/jinzo/watdad/client/compat/WatdadModMenu.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/client/java/app/netlify/jinzo/watdad/client/config/OreOutlineConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/legacy/src/client/java/app/netlify/jinzo/watdad/client/config/OreOutlineConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/client/java/app/netlify/jinzo/watdad/client/config/OreOutlineConfigManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/legacy/src/client/java/app/netlify/jinzo/watdad/client/config/OreOutlineConfigManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/client/java/app/netlify/jinzo/watdad/client/screen/WatdadConfigScreen.java" beforeDir="false" afterPath="$PROJECT_DIR$/legacy/src/client/java/app/netlify/jinzo/watdad/client/screen/WatdadConfigScreen.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/client/resources/watdad.client.mixins.json" beforeDir="false" afterPath="$PROJECT_DIR$/legacy/src/client/resources/watdad.client.mixins.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/app/netlify/jinzo/watdad/Watdad.java" beforeDir="false" afterPath="$PROJECT_DIR$/legacy/src/main/java/app/netlify/jinzo/watdad/Watdad.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/watdad/icon.png" beforeDir="false" afterPath="$PROJECT_DIR$/legacy/src/main/resources/assets/watdad/icon.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/watdad/icon_big.png" beforeDir="false" afterPath="$PROJECT_DIR$/legacy/src/main/resources/assets/watdad/icon_big.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/fabric.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/legacy/src/main/resources/fabric.mod.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/watdad.mixins.json" beforeDir="false" afterPath="$PROJECT_DIR$/legacy/src/main/resources/watdad.mixins.json" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/Collectie/Projecten/Minecraft/Mods/watdad" value="3NgzzRhCFBkJDIjPk8pDD3czhQp" />
+    </persistenceIdMap>
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0
+}]]></component>
+  <component name="ProjectId" id="3NgzzRhCFBkJDIjPk8pDD3czhQp" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Collectie/Projecten/Minecraft/Mods/watdad"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Collectie\Projecten\Minecraft\Mods\watdad\legacy" />
+    </key>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a19523db-ee55-449d-8f89-6a7db21d4b5c" name="Changes" comment="" />
+      <created>1797683760870</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797683760870</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>

@@ -19,7 +19,7 @@ You were probably thinking: damn, what if `diamond_ore` had a different color or
 
 In the mod menu, there is a button to open up `blocks.yml`. This will lead you to a yaml file where you can define blocks and a hex color.
 
-![img.png](.github/images/modmenu.png)
+![img.png](../.github/images/modmenu.png)
 
 You can list any block, as long as it exists.\
 
@@ -27,7 +27,7 @@ You can list any block, as long as it exists.\
 
 **WARNING: I do not recommend listing a common block, like stone, deepslate, dirt, ... as this can cause a big fps drop, lag or even crash your game.**
 
-![img.png](.github/images/custom-blocks.png)
+![img.png](../.github/images/custom-blocks.png)
 
 ## Changelog
 
