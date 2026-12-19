@@ -4,10 +4,15 @@ Ultimate tool to catch x-rayers by using legal x-ray.
 
 ## Features
 
-| What?                         | How?                                            | Description                                                                                      |
-|-------------------------------|-------------------------------------------------|--------------------------------------------------------------------------------------------------|
-| Legal xray                    | Enable spectator mode                           | See what xrayers see, locked behind spectator mode, so staff can't abuse it.                     |
-| Instant coreprotect lookup    | `/xray <level>`                                 | Instant coreprotect lookup command for tracing xrayers in deepslate or stone level (gold mining).|
+| What?                      | How?                  | Description                                                                                       |
+|----------------------------|-----------------------|---------------------------------------------------------------------------------------------------|
+| Legal xray                 | Enable spectator mode | See what xrayers see, locked behind spectator mode, so staff can't abuse it.                      |
+| Instant coreprotect lookup | `/xray <level>`       | Instant coreprotect lookup command for tracing xrayers in deepslate or stone level (gold mining). |
+
+## Build from source
+
+1. Change the `minecraft_target` to your desired MC version in [gradle.properties](gradle.properties).
+2. Run `./gradlew build` to build the mod.
 
 ## Customizing your own highlighted blocks
 
@@ -19,7 +24,7 @@ You were probably thinking: damn, what if `diamond_ore` had a different color or
 
 In the mod menu, there is a button to open up `blocks.yml`. This will lead you to a yaml file where you can define blocks and a hex color.
 
-![img.png](.github/images/modmenu.png)
+![Customized mod menu](.github/images/modmenu.png)
 
 You can list any block, as long as it exists.\
 
@@ -27,21 +32,15 @@ You can list any block, as long as it exists.\
 
 **WARNING: I do not recommend listing a common block, like stone, deepslate, dirt, ... as this can cause a big fps drop, lag or even crash your game.**
 
-![img.png](.github/images/custom-blocks.png)
+![Highlighted lanterns](.github/images/custom-blocks.png)
 
 ## Changelog
 
-### v1.0.0 Basic functionality
+### v1.3.0 Rework structure
 
-Targets versions: `v1.21.4`-`v1.21.8`
+Targets versions: `v1.21.11`
 
-- General code added.
-
-### v1.1.0 Moderation addon
-
-Targets versions: `v1.21.4`-`v1.21.8`
-
-- Added `/xray`.
+- Reworked the code structure to a modular system.
 
 ### v1.2.0 Rework mod
 
@@ -55,6 +54,18 @@ Targets versions: `v1.21.9`-`v1.21.11`
 - Gave the mod menu a new look.
 - Reworked the backend code.
 
+### v1.1.0 Moderation addon
+
+Targets versions: `v1.21.4`-`v1.21.8`
+
+- Added `/xray`.
+
+### v1.0.0 Basic functionality
+
+Targets versions: `v1.21.4`-`v1.21.8`
+
+- General code added.
+
 ## Contributing
 
-If there is a bug present or you have a suggestion/idea, you may always create an [issue](https://github.com/pernio/watdad/issues) or open a [pull request](https://github.com/pernio/watdad/pulls).
+If there is a bug present, or you have a suggestion/idea, you may always create an [issue](https://github.com/pernio/watdad/issues) or open a [pull request](https://github.com/pernio/watdad/pulls).
