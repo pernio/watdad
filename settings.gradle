@@ -1,0 +1,57 @@
+
+pluginManagement {
+    def rootProperties = new Properties()
+    new File(settingsDir, "gradle.properties").withInputStream {
+        rootProperties.load(it)
+    }
+
+    def targetVersion = rootProperties.getProperty("minecraft_target")
+
+    if (!targetVersion) {
+        throw new GradleException("Missing minecraft_target in gradle.properties")
+    }
+
+    def versionFile = new File(
+            settingsDir,
+            "src/fabric/${targetVersion}/versions.properties"
+    )
+
+    if (!versionFile.isFile()) {
+        throw new GradleException(
+                "Unsupported Minecraft version: ${targetVersion}. " +
+                        "Missing ${versionFile}"
+        )
+    }
+
+    def versionProperties = new Properties()
+    versionFile.withInputStream {
+        versionProperties.load(it)
+    }
+
+    def loomVersion = versionProperties.getProperty("loom_version")
+
+    if (!loomVersion) {
+        throw new GradleException(
+                "Missing loom_version in ${versionFile}"
+        )
+    }
+
+    repositories {
+        maven {
+            name = "Fabric"
+            url = "https://maven.fabricmc.net/"
+        }
+
+        gradlePluginPortal()
+    }
+
+    resolutionStrategy {
+        eachPlugin {
+            if (requested.id.id == "net.fabricmc.fabric-loom-remap") {
+                useVersion(loomVersion)
+            }
+        }
+    }
+}
+
+rootProject.name = "Watdad"

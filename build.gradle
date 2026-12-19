@@ -1,0 +1,139 @@
+
+plugins {
+    id 'net.fabricmc.fabric-loom-remap'
+    id 'maven-publish'
+}
+
+// Load the selected Minecraft version configuration
+def targetMinecraftVersion = project.minecraft_target
+
+def versionFile = file(
+        "src/fabric/${targetMinecraftVersion}/versions.properties"
+)
+
+if (!versionFile.isFile()) {
+    throw new GradleException(
+            "Unsupported Minecraft version: ${targetMinecraftVersion}"
+    )
+}
+
+def versionProperties = new Properties()
+
+versionFile.withInputStream {
+    versionProperties.load(it)
+}
+
+// Make version-specific properties available to the build
+versionProperties.each { key, value ->
+    project.ext.set(key.toString(), value.toString())
+}
+
+// Mod properties
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+// Fabric Loom
+loom {
+    splitEnvironmentSourceSets()
+
+    mods {
+        "watdad" {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
+}
+
+// Source directories
+sourceSets {
+    main {
+        java.setSrcDirs([])
+    }
+
+    client {
+        java {
+            setSrcDirs([
+                    "src/common",
+                    "src/fabric/${targetMinecraftVersion}"
+            ])
+        }
+    }
+}
+
+// Repositories
+repositories {
+    mavenCentral()
+
+    maven {
+        name = "Terraformers"
+        url = "https://maven.terraformersmc.com/releases/"
+    }
+}
+
+// Dependencies
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+
+    modCompileOnly "com.terraformersmc:modmenu:${project.modmenu_version}"
+
+    include(implementation("org.yaml:snakeyaml:${project.snakeyaml_version}"))
+}
+
+// Resource processing
+processResources {
+    inputs.property "version", project.version
+    inputs.property "minecraft_version", project.minecraft_version
+    inputs.property "supported_minecraft_versions", project.supported_minecraft_versions
+    inputs.property "loader_version", project.loader_version
+
+    filteringCharset "UTF-8"
+
+    filesMatching("fabric.mod.json") {
+        expand(
+                "version": project.version,
+                "minecraft_version": project.minecraft_version,
+                "supported_minecraft_versions": project.supported_minecraft_versions,
+                "loader_version": project.loader_version
+        )
+    }
+}
+
+// Java configuration
+def targetJavaVersion = Integer.parseInt(project.java_version)
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(targetJavaVersion)
+    withSourcesJar()
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = "UTF-8"
+    options.release.set(targetJavaVersion)
+}
+
+// JAR
+jar {
+    from("LICENSE.txt") {
+        rename {
+            "${it}_${project.archives_base_name}"
+        }
+    }
+}
+
+// Maven publishing
+publishing {
+    publications {
+        create("mavenJava", MavenPublication) {
+            artifactId = project.archives_base_name
+            from components.java
+        }
+    }
+}
